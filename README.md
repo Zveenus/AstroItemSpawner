@@ -5,14 +5,19 @@ A small UE4SS mod setup for Astroneer. It lets you spawn several items, duplicat
 ## Installation
 
 1. Download **UE4SS** from the [UE4SS v4.0.0 release page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) and extract the archive.
+   
 2. Open your Astroneer game folder:
    `C:\Program Files (x86)\Steam\steamapps\common\ASTRONEER\Astro\Binaries\Win64`
+   
 3. Copy the UE4SS folder and DLL from the extracted download into this `Win64` folder, next to the game executable.
+   
 4. Download this mod's files from the repository's **Releases** tab. Open:
    `C:\Program Files (x86)\Steam\steamapps\common\ASTRONEER\Astro\Binaries\Win64\ue4ss`
    Copy the included `Mods` folder and settings `.ini` file into that `ue4ss` folder. If Windows asks whether to replace files, choose **Yes**.
-5. Launch Astroneer normally.
-6. Use the keybinds below. Enjoy!
+   
+5. Launch Astroneer
+
+6. Enjoy!
 
 > If Astroneer is installed somewhere else, use that installation's `Astro\Binaries\Win64` folder. Back up your existing UE4SS files before replacing them.
 
