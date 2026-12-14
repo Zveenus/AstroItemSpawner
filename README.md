@@ -1,4 +1,6 @@
 # Astroneer Item Spawner
+Astroneer cheat
+Astroneer plinth
 
 A small UE4SS mod setup for Astroneer. It lets you spawn several items, duplicate the item you are holding, or delete it.
 
