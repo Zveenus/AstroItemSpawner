@@ -4,6 +4,8 @@ Astroneer plinth
 
 A small UE4SS mod setup for Astroneer. It lets you spawn several items, duplicate the item you are holding, or delete it.
 
+# WORKS with the newest Anniversary Update!
+
 ## Installation
 
 1. Download **UE4SS** from the [UE4SS v4.0.0 release page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) and extract the archive.
